@@ -1,83 +1,45 @@
 <div align="center">
 
-<img src="profile-banner.gif" width="100%" alt="Animated SoftFaR banner with a light blue to white gradient" />
+<img src="profile-banner.gif" width="100%" alt="SoftFaR banner with a light blue to white gradient" />
 
 # Hi, I'm Muhamad Fadil 👋
 
-### Builder · Learner · Developer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg" />
+  <img src="typing-light.svg" width="360" alt="I design and build websites. I test odd ideas in the Lab. I learn by finishing things." />
+</picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1100&color=55A9D8&center=true&vCenter=true&width=620&lines=Learning+by+building+real+projects;Exploring+web+development;Turning+ideas+into+web+experiments;Always+curious%2C+always+improving" alt="Typing SVG" />
+I started with HTML and CSS in 2023 and published my first website, for a mosque, in February 2024.<br />
+Today I build websites as **SoftSpace**, my independent digital studio.
 
-[![GitHub](https://img.shields.io/badge/GitHub-SoftFaR-85C8ED?style=flat&logo=github&logoColor=203B50)](https://github.com/SoftFaR)
-[![Profile Views](https://komarev.com/ghpvc/?username=SoftFaR&color=8CCFF1&style=flat&label=PROFILE+VIEWS)](https://github.com/SoftFaR)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm **Muhamad Fadil**, a developer in progress who enjoys learning through building real projects. This profile is where I share my website projects, experiments, and coding journey.
-
-- 🌐 Interested in **web development** and creating useful digital experiences.
-- 🎨 Enjoy exploring **website design, UI/UX, and interactive details**.
-- 🧪 Learn by building, testing, troubleshooting, and improving projects.
-- 📈 Use GitHub to document my progress and keep my work organized.
-
-## 🛠️ Technologies & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,cpp,arduino,vscode,git,github&theme=light" alt="HTML, CSS, JavaScript, C++, Arduino, VS Code, Git and GitHub icons" />
+**[Visit SoftSpace](https://softspace-portofolio.vercel.app/)** &nbsp;|&nbsp; **[Play in the Lab](https://softspace-portofolio.vercel.app/lab.html)** &nbsp;|&nbsp; **[Start a project](https://softspace-portofolio.vercel.app/#contact)**
 
 </div>
 
-## 🚀 Featured Projects
+## Selected work
 
-These are the five projects I'm currently highlighting on my profile.
+Demos and practice builds are labelled as what they are. Each case study covers the brief, the decisions and the limits.
 
-| # | Project | Overview | Repository |
-|:--:|:--|:--|:--:|
-| 01 | **Portofolio-Website** | A personal portfolio website to present my profile and work. | [View repo](https://github.com/SoftFaR/Portofolio-Website) |
-| 02 | **JelajahNusa-Discover-Indonesia** | A multi-page travel website featuring destinations, travel packages, trip planning, and contact information. | [View repo](https://github.com/SoftFaR/JelajahNusa-Discover-Indonesia) · [Live demo](https://softfar.github.io/JelajahNusa-Discover-Indonesia/) |
-| 03 | **arunika-parfume-demos** | A perfume e-commerce demo with product collections, filters, scent discovery, product previews, and a shopping bag. | [View repo](https://github.com/SoftFaR/arunika-parfume-demos) |
-| 04 | **jadwal-solat** | A website project focused on displaying prayer schedules. | [View repo](https://github.com/SoftFaR/jadwal-solat) |
-| 05 | **Masjid-Al-Qalam1** | A mosque information website with home, management, and about pages. | [View repo](https://github.com/SoftFaR/Masjid-Al-Qalam1) |
+| Project | What it is | See it |
+| :-- | :-- | :-- |
+| **JelajahNusa** | A five-page travel site for Indonesia that ends in a trip you can print. Published frontend, no backend. | [Live](https://softfar.github.io/JelajahNusa-Discover-Indonesia/), [case&nbsp;study](https://softspace-portofolio.vercel.app/work/jelajahnusa.html), [code](https://github.com/SoftFaR/JelajahNusa-Discover-Indonesia) |
+| **CareConnect** | Matches families with caregivers and shows the reasons behind every score. Competition prototype, fictional data. | [Live](https://softfar.github.io/CareConnect/), [case&nbsp;study](https://softspace-portofolio.vercel.app/work/careconnect.html), [code](https://github.com/SoftFaR/CareConnect) |
+| **NusaProperti** | A property landing page that gets to the listings in one scroll. Practice build, placeholder listings. | [Live](https://softfar.github.io/NusaProperty-NEW/), [case&nbsp;study](https://softspace-portofolio.vercel.app/work/nusaproperti.html), [code](https://github.com/SoftFaR/NusaProperty-NEW) |
+| **Arunika Perfume** | A perfume shop for people who know the mood but not the name. Storefront demo, sample catalogue. | [Live](https://softfar.github.io/arunika-parfume-demos/), [case&nbsp;study](https://softspace-portofolio.vercel.app/work/arunika-perfume.html), [code](https://github.com/SoftFaR/arunika-parfume-demos) |
+| **Wellora** | A CSS exercise that grew into a page with articles and a working calculator. Flexbox learning project. | [Live](https://softfar.github.io/wellora-rpl/), [case&nbsp;study](https://softspace-portofolio.vercel.app/work/wellora.html), [code](https://github.com/SoftFaR/wellora-rpl) |
 
-<div align="center">
+## From the Lab
 
-[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-SoftFaR-85C8ED?style=for-the-badge&logo=github&logoColor=203B50)](https://github.com/SoftFaR?tab=repositories)
+<a href="https://softspace-portofolio.vercel.app/lab.html"><img src="lab-reel.gif" width="100%" alt="Three Lab experiments in motion: a ribbon that follows the cursor, a swarm of small lines, and letters that change weight near the pointer" /></a>
 
-</div>
+Three of the twelve browser experiments in the Lab, recorded from the real page. You can move them yourself: [Cursor Studies](https://softspace-portofolio.vercel.app/lab.html#cursor), [Swarm Simulation](https://softspace-portofolio.vercel.app/lab.html#swarm) and [Type in Motion](https://softspace-portofolio.vercel.app/lab.html#typemotion).
 
-## 📊 GitHub Overview
+## Tools
 
-<div align="center">
+<img src="tools.svg" alt="HTML, CSS, JavaScript, C++, Arduino, VS Code, Git and GitHub" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SoftFaR&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=4B9FCB&icon_color=79BDE5&text_color=587080&ring_color=79BDE5" alt="SoftFaR GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoftFaR&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=4B9FCB&text_color=587080" alt="Most used languages" />
+I also use Canvas 2D, the Web Audio API and GSAP. I am currently learning TypeScript and React for larger interfaces, and PHP, Laravel and SQL to go beyond the frontend.
 
-</div>
+## Get in touch
 
-## 🗓️ Contribution Activity
-
-<div align="center">
-
-<!-- Contribution heatmap image: sky-blue palette. -->
-<img src="https://ghchart.rshah.org/78C8F0/SoftFaR" alt="SoftFaR GitHub contribution activity calendar" width="100%" />
-
-[View contribution activity on GitHub](https://github.com/SoftFaR)
-
-</div>
-
----
-
-<div align="center">
-
-### Still learning. Still building. ✨
-
-Thanks for visiting my profile. Feel free to explore my repositories and follow my progress.
-
-**[GitHub Profile](https://github.com/SoftFaR)**
-
-</div>
+Have a project in mind? Use the [inquiry form](https://softspace-portofolio.vercel.app/#contact) or message [@softspace.dev](https://www.instagram.com/softspace.dev/) on Instagram.
